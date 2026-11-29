@@ -136,9 +136,9 @@ export function Footer({ minimal = false, map = false }: { minimal?: boolean; ma
             <span dir="ltr">© 2026</span>
           </p>
           <div className="footer-legal">
-            <a href="#footer">{L('اتفاقية الخدمة', 'Service Agreement')}</a>
+            <a href="https://app.salesup.sa/legal/terms">{L('اتفاقية الخدمة', 'Service Agreement')}</a>
             <span aria-hidden="true">·</span>
-            <a href="#footer">{L('سياسة الخصوصية', 'Privacy Policy')}</a>
+            <a href="https://app.salesup.sa/legal/privacy">{L('سياسة الخصوصية', 'Privacy Policy')}</a>
           </div>
         </div>
 
